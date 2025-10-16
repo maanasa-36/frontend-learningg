@@ -1,0 +1,36 @@
+body {
+  background-color: rgb(244, 239, 239);
+  color: var(--text-color);
+  font-family: 'Segoe UI', sans-serif;
+  padding: 2rem;
+}
+
+h3 {
+    text-align: center;
+  color: var(--heading-color);
+  margin-bottom: 1rem;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+  background: wheat;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+input.form-control {
+  background-color:aliceblue;
+  border: 5px;
+  color: var(--text-color);
+}
+
+button.btn-primary {
+  background-color: var(--primary-color);
+  border: none;
+}
+
+button.btn-primary:hover {
+  background-color: var(--primary-hover);
+}
